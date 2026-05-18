@@ -10,3 +10,5 @@
 [[Функциональные требования]]
 
 [[Схема базы данных]]
+
+[Презентация](https://docs.google.com/presentation/d/1JtO82mJ2o4r2r7VkL-DZ-cxQqaeQYIWSjOiIea2DKLA/edit?usp=sharing)
